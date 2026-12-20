@@ -2,7 +2,7 @@
 export const contact = {
   email: "info@rhuwinads.com",      // TODO: replace with your real email
   phone: "+91 78451 25597",          // TODO: replace with your real phone
-  address: "No 16A, Ravichandran 2nd Street, Military Quarters, Kallukuttai, Perungudi, Chennai 600096", // TODO
+  address: "No. 76, Lakshmi Tower, 2nd Floor, Door No.28/7, III East Street, Kamarajar Nagar, Thiruvanmiyur, Chennai- 600 041.", // TODO
 };
 
 // From logo.xlsx. Logos live in public/clients/ (file name = "logo").
